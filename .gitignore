@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment secrets
+.env
+
+# Uploaded and exported videos
+static/uploads/*
+static/exports/*
+
+# Keep empty folders in Git
+!static/uploads/.gitkeep
+!static/exports/.gitkeep
+
+# Editor files
+.vscode/
